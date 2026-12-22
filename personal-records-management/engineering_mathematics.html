@@ -1,0 +1,513 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-default-color-scheme=auto>
+
+
+
+<head>
+  <meta charset="UTF-8">
+
+  <link rel="apple-touch-icon" sizes="76x76" href="/blog/img/cat-icon.png">
+  <link rel="icon" href="/blog/img/cat-icon.png">
+  
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  
+  <meta name="theme-color" content="#2f4154">
+  <meta name="author" content="Charley Fu">
+  <meta name="keywords" content="查理怎麼說,技術,生活,日記,心得,思考,自我成長,身心靈">
+  
+    <meta name="description" content="二維表面積 三維體積 的轉換 微積分的二維與三維 l s v 與偏微分等等定義三維封閉表面積 工程數學和我說 ai 的故事該如何看待ai 的使用最關鍵的在於 初始值當初始值明確清楚後後續就能讓 ai 幫人類去做確認的行為之後人類的發展模式將會和過往完全不同不用透過過程去看見人所付出而才能得到的價值 而是自身是否能了解知識或科學的原理計算等驗證就是外包到 ai 領域而 ai 將會重新和統計學產生">
+<meta property="og:type" content="website">
+<meta property="og:title" content="工程數學">
+<meta property="og:url" content="https://iachievedream.github.io/blog/personal-records-management/engineering_mathematics">
+<meta property="og:site_name" content="查理怎麼說">
+<meta property="og:description" content="二維表面積 三維體積 的轉換 微積分的二維與三維 l s v 與偏微分等等定義三維封閉表面積 工程數學和我說 ai 的故事該如何看待ai 的使用最關鍵的在於 初始值當初始值明確清楚後後續就能讓 ai 幫人類去做確認的行為之後人類的發展模式將會和過往完全不同不用透過過程去看見人所付出而才能得到的價值 而是自身是否能了解知識或科學的原理計算等驗證就是外包到 ai 領域而 ai 將會重新和統計學產生">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2026-06-03T16:00:00.000Z">
+<meta property="article:modified_time" content="2026-06-03T16:00:00.000Z">
+<meta property="article:author" content="Charley Fu">
+<meta property="article:tag" content="math">
+<meta property="article:tag" content="技術">
+<meta name="twitter:card" content="summary_large_image">
+  
+  
+  
+  <title>工程數學 - 查理怎麼說</title>
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
+
+
+
+
+
+<!-- 主题依赖的图标库，不要自行修改 -->
+<!-- Do not modify the link that theme dependent icons -->
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1749284_5i9bdhy70f8.css">
+
+
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1736178_k526ubmyhba.css">
+
+
+<link  rel="stylesheet" href="/blog/css/main.css" />
+
+
+  <link id="highlight-css" rel="stylesheet" href="/blog/css/highlight.css" />
+  
+    <link id="highlight-css-dark" rel="stylesheet" href="/blog/css/highlight-dark.css" />
+  
+
+
+
+  
+<link rel="stylesheet" href="/blog/css/custom.css">
+
+
+
+  <script id="fluid-configs">
+    var Fluid = window.Fluid || {};
+    Fluid.ctx = Object.assign({}, Fluid.ctx)
+    var CONFIG = {"hostname":"iachievedream.github.io","root":"/blog/","version":"1.9.9","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/blog/local-search.xml","include_content_in_search":true};
+
+    if (CONFIG.web_analytics.follow_dnt) {
+      var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
+      Fluid.ctx.dnt = dntVal && (dntVal.startsWith('1') || dntVal.startsWith('yes') || dntVal.startsWith('on'));
+    }
+  </script>
+  <script  src="/blog/js/utils.js" ></script>
+  <script  src="/blog/js/color-schema.js" ></script>
+  
+
+
+  
+<link rel="alternate" href="/blog/atom.xml" title="查理怎麼說" type="application/atom+xml">
+</head>
+
+
+<body>
+  
+
+  <header>
+    
+
+<div class="header-inner" style="height: 60vh;">
+  <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="/blog/">
+      <strong>查理怎麼說</strong>
+    </a>
+
+    <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
+            data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <div class="animated-icon"><span></span><span></span><span></span></div>
+    </button>
+
+    <!-- Collapsible content (desktop) -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ml-auto text-center">
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/blog/about/" target="_self">
+                <i class="iconfont icon-user-fill"></i>
+                <span>關於我</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/blog/knowledge/" target="_self">
+                <i class="iconfont icon-category-fill"></i>
+                <span>專業知識</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/blog/journal/" target="_self">
+                <i class="iconfont icon-archive-fill"></i>
+                <span>日記分享</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" target="_self" href="javascript:;" role="button"
+                 data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                <i class="iconfont icon-link-fill"></i>
+                <span>更多</span>
+              </a>
+              <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/blog/education-and-learning/" target="_self">
+                    <i class="iconfont icon-link-fill"></i>
+                    <span>教育與學習</span>
+                  </a>
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/blog/personal-records-management/" target="_self">
+                    <i class="iconfont icon-link-fill"></i>
+                    <span>個人管理紀錄</span>
+                  </a>
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/blog/thoughts/" target="_self">
+                    <i class="iconfont icon-tags-fill"></i>
+                    <span>自我想法</span>
+                  </a>
+                
+              </div>
+            </li>
+          
+        
+        
+          <li class="nav-item" id="search-btn">
+            <a class="nav-link" target="_self" href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <i class="iconfont icon-search"></i>
+            </a>
+          </li>
+          
+        
+        
+          <li class="nav-item" id="color-toggle-btn">
+            <a class="nav-link" target="_self" href="javascript:;" aria-label="Color Toggle">
+              <i class="iconfont icon-dark" id="color-toggle-icon"></i>
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile grid menu overlay -->
+<div id="mobile-grid-menu" class="d-lg-none">
+  <div class="mobile-grid-menu-inner">
+    <div class="container">
+      <div class="row">
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/blog/about/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-user-fill"></i>
+                  <span>關於我</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/blog/knowledge/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-category-fill"></i>
+                  <span>專業知識</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/blog/journal/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-archive-fill"></i>
+                  <span>日記分享</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            
+            <div class="col-12 mobile-grid-group-header">
+              <i class="iconfont icon-link-fill"></i>
+              <span>更多</span>
+            </div>
+            
+              
+              
+              
+              <div class="col-4 mobile-grid-cell">
+                <a href="/blog/education-and-learning/" target="_self">
+                  <div class="mobile-grid-item">
+                    <i class="iconfont icon-link-fill"></i>
+                    <span>教育與學習</span>
+                  </div>
+                </a>
+              </div>
+            
+              
+              
+              
+              <div class="col-4 mobile-grid-cell">
+                <a href="/blog/personal-records-management/" target="_self">
+                  <div class="mobile-grid-item">
+                    <i class="iconfont icon-link-fill"></i>
+                    <span>個人管理紀錄</span>
+                  </div>
+                </a>
+              </div>
+            
+              
+              
+              
+              <div class="col-4 mobile-grid-cell">
+                <a href="/blog/thoughts/" target="_self">
+                  <div class="mobile-grid-item">
+                    <i class="iconfont icon-tags-fill"></i>
+                    <span>自我想法</span>
+                  </div>
+                </a>
+              </div>
+            
+          
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-search-btn">
+            <a href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-search"></i>
+                <span>Search</span>
+              </div>
+            </a>
+          </div>
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-color-toggle-btn"
+               data-label-light="Light"
+               data-label-dark="Dark">
+            <a href="javascript:;" aria-label="Color Toggle">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-dark" id="mobile-color-toggle-icon"></i>
+                <span id="mobile-color-toggle-label">Dark</span>
+              </div>
+            </a>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+
+<div id="banner" class="banner" parallax=true
+     style="background: url('/blog/img/default.png') no-repeat center center; background-size: cover;">
+  <div class="full-bg-img">
+    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
+      <div class="banner-text text-center fade-in-up">
+        <div class="h2">
+          
+            <span id="subtitle" data-typed-text="工程數學"></span>
+          
+        </div>
+
+        
+      </div>
+
+      
+    </div>
+  </div>
+</div>
+
+
+
+</div>
+
+  </header>
+
+  <main>
+    
+      <div class="container nopadding-x-md">
+        <div id="board"
+          >
+          
+          <div class="container">
+            <div class="row">
+              <div class="col-12 col-md-10 m-auto">
+                
+
+<article class="page-content">
+  <!-- Engineering Mathematics -->
+
+<p>二維表面積 三維體積 的轉換</p>
+<p>微積分的二維與三維</p>
+<p>l s v 與偏微分等等定義<br>三維封閉表面積</p>
+<h2 id="工程數學和我說-ai-的故事該如何看待"><a href="#工程數學和我說-ai-的故事該如何看待" class="headerlink" title="工程數學和我說 ai 的故事該如何看待"></a>工程數學和我說 ai 的故事該如何看待</h2><p>ai 的使用最關鍵的在於 <code>初始值</code><br>當初始值明確清楚後<br>後續就能讓 ai 幫人類去做確認的行為<br>之後人類的發展模式將會和過往完全不同<br>不用透過過程去看見人所付出而才能得到的價值</p>
+<p>而是自身是否能了解知識或科學的原理<br>計算等驗證就是外包到 ai 領域<br>而 ai 將會重新和統計學<br>產生新的化學反應而升維</p>
+<p>眾數與平均數<br>正常與多數人等<br>都會有新的延伸</p>
+<p>「AI 馬鞍」通常是指 2026 年在 AI 代理（AI Agent）領域<br>爆紅的概念 Harness<br>（常譯為「駕馭工程」或「馬鞍工程」，Harness Engineering）<br>它把 AI 模型比喻為一匹有力的馬<br>而 Harness 就是套在模型外面的馬鞍、韁繩與控制系統<br>用來引導 AI 安全、穩定地完成任務</p>
+<p>如何穩定固定的控制 ai 產出符合正確的答覆<br>就是關鍵<br>原先 ai 是透過猜幫忙<br>最後則又需要回歸確定的方法<br>在某方面去看待<br>就是脫褲子放屁<br>最終最後的大哉問<br>還是需要透過人的智慧<br>或是長出來的智慧去做面對於解決</p>
+<h2 id="拉普拉斯轉換"><a href="#拉普拉斯轉換" class="headerlink" title="拉普拉斯轉換"></a>拉普拉斯轉換</h2><p>就是印度數學的一種解法<br>直接解太費勁<br>所以就換一個好方法以方便將它運算出來</p>
+<p>像是 98<em>97很難運算<br>但如果變成(100-2)</em>(100-3)<br>使用四則運算的方式配方順序調整<br>10000-500+6<br>9506</p>
+<h2 id="2026-11-21"><a href="#2026-11-21" class="headerlink" title="2026-11-21"></a>2026-11-21</h2><h3 id="何謂知識"><a href="#何謂知識" class="headerlink" title="何謂知識"></a>何謂知識</h3><p>就是不知道時<br>想要解決問題但無法解決<br>但當知道知識時<br>就了解該如何解決所發生的事情<br>而且反過來思考<br>如果不使用這個知識<br>能否解決這個所遇見的問題<br>反而無法<br>那就算是一種已經驗證的部分真理</p>
+<p>在最近的 <code>黎曼猜想</code> 新聞所發想到的靈感</p>
+<blockquote>
+<p>黎曼猜想 空白不夠</p>
+</blockquote>
+<p>經典名言。這句梗源自17世紀法國數學家費馬（Pierre de Fermat）。他在閱讀古希臘數學著作《算術》時，於頁邊空白處寫下著名的費馬大定理，並附註：「我對這個命題有一個絕妙的證明，但這裡的空白太小，寫不下。」</p>
+
+
+  
+
+</article>
+
+
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    
+
+    
+      <a id="scroll-top-button" aria-label="TOP" href="#" role="button">
+        <i class="iconfont icon-arrowup" aria-hidden="true"></i>
+      </a>
+    
+
+    
+      <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
+     aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
+    <div class="modal-content">
+      <div class="modal-header text-center">
+        <h4 class="modal-title w-100 font-weight-bold">Search</h4>
+        <button type="button" id="local-search-close" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body mx-3">
+        <div class="md-form mb-5">
+          <input type="text" id="local-search-input" class="form-control validate">
+          <label data-error="x" data-success="v" for="local-search-input">Keyword</label>
+        </div>
+        <div class="list-group" id="local-search-result"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    
+
+    
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+  
+    <div class="footer-content">
+       <a href="https://hexo.io" target="_blank" rel="nofollow noopener"><span>Hexo</span></a> <i class="iconfont icon-love"></i> <a href="https://github.com/fluid-dev/hexo-theme-fluid" target="_blank" rel="nofollow noopener"><span>Fluid</span></a> 
+    </div>
+  
+  
+  
+</div>
+
+  </footer>
+
+  <!-- Scripts -->
+  
+  <script  src="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.js" ></script>
+  <link  rel="stylesheet" href="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.css" />
+
+  <script>
+    NProgress.configure({"showSpinner":false,"trickleSpeed":100})
+    NProgress.start()
+    window.addEventListener('load', function() {
+      NProgress.done();
+    })
+  </script>
+
+
+<script  src="https://lib.baomitu.com/jquery/3.6.4/jquery.min.js" ></script>
+<script  src="https://lib.baomitu.com/twitter-bootstrap/4.6.1/js/bootstrap.min.js" ></script>
+<script  src="/blog/js/events.js" ></script>
+<script  src="/blog/js/plugins.js" ></script>
+
+
+  <script  src="https://lib.baomitu.com/typed.js/2.0.12/typed.min.js" ></script>
+  <script>
+    (function (window, document) {
+      var typing = Fluid.plugins.typing;
+      var subtitle = document.getElementById('subtitle');
+      if (!subtitle || !typing) {
+        return;
+      }
+      var text = subtitle.getAttribute('data-typed-text');
+      
+        typing(text);
+      
+    })(window, document);
+  </script>
+
+
+
+
+  
+    <script  src="/blog/js/img-lazyload.js" ></script>
+  
+
+
+
+
+  <script  src="/blog/js/local-search.js" ></script>
+
+
+
+
+
+<!-- 主题的启动项，将它保持在最底部 -->
+<!-- the boot of the theme, keep it at the bottom -->
+<script  src="/blog/js/boot.js" ></script>
+
+
+  
+
+  <noscript>
+    <div class="noscript-warning">Blog works best with JavaScript enabled</div>
+  </noscript>
+</body>
+</html>
